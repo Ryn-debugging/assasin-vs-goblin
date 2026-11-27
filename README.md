@@ -1,6 +1,6 @@
 # 🗡️ Shadow Assassin vs Goblins
 
-**Shadow Assassin vs Goblins** adalah game 2D Action Platformer seru berbasis HTML5 Canvas yang telah dibungkus menjadi aplikasi **Android APK** native (Signed Release APK) dengan dukungan offline penuh, kontrol layar sentuh (touchscreen), dan efek audio sintetis tanpa ketergantungan internet.
+**Shadow Assassin vs Goblins** adalah game 2D Action Platformer seru berbasis HTML5 Canvas yang telah dibungkus menjadi aplikasi **Android APK** native (Signed Release APK) dengan dukungan offline penuh, kontrol layar sentuh (touchscreen), dan efek audio sintetis tanpa ketergantungan internet dan gratis dengan 30 stages.
 
 ---
 
@@ -9,10 +9,11 @@
 Kamu bisa langsung mengunduh file APK versi terbaru (**v4.0.0 - Release APK • Edisi Maksimal 2D**) melalui tautan berikut:
 
 👉 **[Download ShadowAssassin.apk (v4.0.0)](https://github.com/Ryn-debugging/assasin-vs-goblin/releases/latest/download/ShadowAssassin.apk)**
+terima kasih...
 
-atau lihat semua rilis di halaman **[GitHub Releases](https://github.com/Ryn-debugging/assasin-vs-goblin/releases/latest)**.
+atau lihat semua rilis yg aku perbaharui di halaman **[GitHub Releases](https://github.com/Ryn-debugging/assasin-vs-goblin/releases/latest)**.
 
-### 📲 Cara Install di HP Android (Penting!)
+### 📲 Cara Install di HP Android (Penting!!!1)
 1. Unduh file **`ShadowAssassin.apk`** menggunakan browser (Chrome/Safari/dll).
 2. Jika muncul *"Tidak dapat membuka file"* saat diketuk langsung dari notifikasi/browser dalam aplikasi (WhatsApp/Telegram/dll), buka aplikasi **Pengelola File / File Manager / Files** bawaan HP kamu, lalu masuk ke folder **Download** dan ketuk file **`ShadowAssassin.apk`**.
 3. Jika diminta izin keamanan, pilih **Setelan** dan aktifkan **"Izinkan dari sumber ini"** (*Install from Unknown Sources*).
@@ -88,3 +89,4 @@ Game ini dirancang untuk dapat dimainkan di **Smartphone (Touchscreen)** maupun 
    ```
    app/build/outputs/apk/release/app-release.apk
    ```
+   terima kasihhh sudah mencoba game ini........
